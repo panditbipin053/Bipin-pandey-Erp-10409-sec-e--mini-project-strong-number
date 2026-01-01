@@ -37,4 +37,4 @@ int main() {
     return 0;
 }
 //Enter a number: 145
-//145https://github.com/panditbipin053/Bipin-pandey-Erp-10409-sec-e--mini-project-strong-number is a Strong Number.
+//145 is a Strong Number.
